@@ -1,0 +1,60 @@
+# Node / React
+Frontend/
+node_modules/
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+Frontend/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.*
+Frontend/.env
+Frontend/.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Optional: ignore local uploads backups (keep actual uploads tracked)
+# uploads/tmp/
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Ignore PHP files
+*.log
+*.cache
+
+# PHP dependencies
+vendor/
+composer.lock
+
+# Ignore uploaded files (keep directory structure)
+uploads/*
+!uploads/.gitkeep
+uploads/posts/*
+!uploads/posts/.gitkeep
+uploads/profile_pictures/*
+!uploads/profile_pictures/.gitkeep
+
+# Ignore backups
+*.bak
+*.backup
+
+# Ignore temporary files
+tmp/
+temp/
+

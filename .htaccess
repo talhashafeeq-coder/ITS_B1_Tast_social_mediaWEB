@@ -1,0 +1,17 @@
+# Enable rewrite engine
+RewriteEngine On
+
+# Redirect to login if not authenticated (optional)
+# Uncomment these lines if you want to protect all pages
+# RewriteCond %{REQUEST_FILENAME} !-f
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteCond %{REQUEST_URI} !^/auth/
+# RewriteRule ^(.*)$ auth/login.php [L]
+
+# Prevent directory listing
+Options -Indexes
+
+# Error pages
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+
